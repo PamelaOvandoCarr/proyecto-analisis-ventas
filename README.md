@@ -1,25 +1,40 @@
-# proyecto-analisis-ventas
-Proyecto de análisis de ventas utilizando Python, Pandas y Matplotlib
-# Proyecto de Análisis de Ventas
+# 📊 Análisis de Ventas con Python
 
-## Objetivo
+## Descripción
 
-Analizar datos de ventas utilizando Python para identificar productos con mejor desempeño.
+Este proyecto tiene como objetivo analizar datos de ventas utilizando Python y herramientas de análisis de datos para identificar patrones de desempeño y obtener información útil para la toma de decisiones.
 
-## Herramientas utilizadas
+## Tecnologías Utilizadas
 
 - Python
 - Pandas
 - Matplotlib
+- CSV
 
-## Resultados obtenidos
+## Análisis Realizado
+
+Durante el proyecto se realizaron las siguientes actividades:
+
+- Carga y procesamiento de datos desde archivos CSV.
+- Cálculo de ventas totales.
+- Obtención del promedio de ventas.
+- Identificación del producto con mayor número de ventas.
+- Generación de visualizaciones mediante gráficos de barras.
+
+## Resultados Principales
 
 - Ventas totales: 100
 - Promedio de ventas: 20
 - Producto más vendido: Laptop
 
-## Archivos del proyecto
+## Archivos del Proyecto
 
-- ventas.csv
-- analisis_ventas.py
-- ventas_por_producto.png
+- `ventas.csv` → Conjunto de datos utilizado.
+- `analisis_ventas.py` → Código de análisis.
+- `ventas_por_producto.png` → Visualización de resultados.
+
+## Autor
+
+Pamela Ovando Carrion
+
+Estudiante de Ingeniería en Ciencia de Datos.
